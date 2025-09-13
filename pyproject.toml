@@ -1,0 +1,15 @@
+[project]
+name = "kafka-sample"
+version = "0.1.0"
+description = "Kafka Producer and Consumer Example"
+requires-python = ">=3.8.1"
+dependencies = [
+    "confluent-kafka>=2.3.0",
+    "python-dotenv==1.0.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "black>=23.7.0",
+    "flake8>=6.0.0",
+]
